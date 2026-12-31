@@ -27,11 +27,13 @@ In file names, `anchored` means PALS + residual, and `fc` means the MR surfaces 
 
 | File | Contents |
 |---|---|
-| `dataset/Data/deribit_btcusdc_1h.csv` | Hourly BTC/USDC prices and volume |
-| `dataset/Data/deribit_btc_options_mark_price_1h.csv` | Hourly BTC option prices and volume by contract |
+| `dataset/Data/deribit_btcusdc_1h.csv` | Hourly BTC/USDC prices and volume (confidential, not included) |
+| `dataset/Data/deribit_btc_options_mark_price_1h.csv` | Hourly BTC option prices and volume by contract (confidential, not included) |
 | `dataset/Output/{call,put}_IV_surface.csv` | Observed IV surfaces |
 | `dataset/Output/{call,put}_IV_surface_t+1.csv` | Next-hour surfaces simulated by the MR model |
 | `dataset/Output/{call,put}_IV_surface_t+1_kappa_tau.csv` | The (κ, τ) variant of the MR simulation |
+
+The raw market data in `dataset/Data/` is confidential and is not included in this repository. See [`dataset/Data/README.md`](dataset/Data/README.md) for the expected files.
 
 - **Grid:** 20 expiries (τ = 0.01 to 0.20 years) × 19 log-moneyness levels (x = ln(K/S) from -0.45 to 0.45).
 - **Period:** 729 hours, 2026-03-17 00:00 to 2026-04-16 08:00.
@@ -102,7 +104,7 @@ Developed with Python 3.14 and PyTorch 2.11 (CUDA 12.8) on Windows. A GPU is use
 
 ## Usage
 
-Run everything from the repository root. Training overwrites the existing checkpoints and results.
+Run everything from the repository root. Training, tuning and several analysis scripts need the confidential files in `dataset/Data/`. Training overwrites the existing checkpoints and results.
 
 **Train one model** with its saved hyperparameters (5 seeds, best validation seed kept):
 
@@ -149,7 +151,7 @@ python factor_importance.py              # input importance
 iv_common.py      Data loading, model definitions, training and evaluation
 model/            Training scripts and tuned hyperparameters (best_hparams_*.json)
 hpo/              Optuna tuning script and study databases
-dataset/          Market data, IV surfaces and MR simulations, plus the risk-measure notebook
+dataset/          IV surfaces and MR simulations, plus the risk-measure notebook
 checkpoints/      Trained weights (put models in checkpoints/put/)
 call_result/      Call predictions, metrics and figures
 put_result/       Put predictions, metrics and figures
