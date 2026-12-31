@@ -121,7 +121,7 @@ python plot_input_gradients.py           # input gradients
 python factor_importance.py              # input importance
 ```
 
-The graphical-abstract scripts, `plot_call_put_merged.py` and `merge_gradient_call_put.py` write to a hard-coded folder on `F:\`. Change `OUT_DIR` or `OUT` at the top of the script before running them elsewhere.
+`make_graphical_abstract_pptx_v1.py`, `plot_call_put_merged.py` and `merge_gradient_call_put.py` write to a hard-coded folder on `F:\`. Change `OUT_DIR` at the top of the script before running them elsewhere.
 
 ## Repository layout
 
