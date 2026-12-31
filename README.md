@@ -70,6 +70,26 @@ Test set, quoted cells only. WAPE is total absolute error divided by total actua
 
 Full tables are in `call_result/model_comparison/split_metrics.csv` and `put_result/model_comparison/split_metrics.csv`.
 
+## Risk measure: delta hedging
+
+[`dataset/rev1-risk-mitigate_tau01-02.ipynb`](dataset/rev1-risk-mitigate_tau01-02.ipynb) produces the numerical results for the risk measure used in the paper's discussion. It delta-hedges BTC calls for one hour at a time and compares the hedging error when the Black-Scholes delta uses the IV from:
+
+- the MR-ViT-Mamba forecast for hour t+1,
+- the mean-reverting (MR) simulation for hour t+1, or
+- the observed IV at hour t (benchmark).
+
+**Set-up:** test period, 108 hourly hedges, 3,545 grid-point calls with 0.05 ≤ x ≤ 0.25 and 0.10 ≤ τ ≤ 0.20. Option values are recovered from the observed IV surface with Black-Scholes (r = 0), not taken from Deribit option prices. dΠ_t is the hourly profit and loss of a portfolio holding one hedged short call at every grid point.
+
+| IV used for the delta | Σ\|dΠ_t\| | vs. benchmark | RMS dΠ_t | Σ dΠ_t |
+|---|---|---|---|---|
+| MR-ViT-Mamba forecast | **47.93** | **-18.1%** | **0.65** | **3.90** |
+| MR simulation | 59.39 | +1.5% | 0.83 | 4.58 |
+| Observed IV at t (benchmark) | 58.53 | – | 0.82 | 4.56 |
+
+Values are in USDC. Lower Σ|dΠ_t| and RMS mean less hedging error, and Σ dΠ_t is better closer to 0. The notebook compares these three deltas only and has no unhedged baseline.
+
+**To run it:** the notebook expects a different folder layout from this repository. In `dataset/`, copy `best_result/MR-ViT-Mamba_call_forecast_t+1.csv` into `Output/ML-result/` and create an empty folder named `Claude generated/`, where the figure is saved. Then run the notebook from `dataset/`.
+
 ## Setup
 
 ```bash
@@ -129,7 +149,7 @@ python factor_importance.py              # input importance
 iv_common.py      Data loading, model definitions, training and evaluation
 model/            Training scripts and tuned hyperparameters (best_hparams_*.json)
 hpo/              Optuna tuning script and study databases
-dataset/          Market data, IV surfaces and MR simulations
+dataset/          Market data, IV surfaces and MR simulations, plus the risk-measure notebook
 checkpoints/      Trained weights (put models in checkpoints/put/)
 call_result/      Call predictions, metrics and figures
 put_result/       Put predictions, metrics and figures
