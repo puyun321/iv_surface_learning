@@ -1,0 +1,13 @@
+=== 2026-11-03 23:40:33 start ===
+study vitmamba: 0 trials already done, running 10 more
+trial 00 val_mse=1.23198e-04 epochs=80 {'lr': 0.0002358283798911618, 'weight_decay': 0.00269703067464612, 'dropout': 0.0752607840154024, 'd_model': 64, 'n_layers': 3, 'state_dim': 8}
+trial 01 val_mse=8.66429e-04 epochs=80 {'lr': 3.20788521217776e-05, 'weight_decay': 0.004138811761482751, 'dropout': 0.24097941560325065, 'd_model': 32, 'n_layers': 2, 'state_dim': 32}
+trial 02 val_mse=8.96773e-05 epochs=80 {'lr': 7.4133982012552e-05, 'weight_decay': 2.1488774768625695e-05, 'dropout': 0.3843638968946711, 'd_model': 128, 'n_layers': 4, 'state_dim': 8}
+trial 03 val_mse=1.68749e-04 epochs=80 {'lr': 8.173380351412222e-05, 'weight_decay': 0.0037497484085624974, 'dropout': 0.09559473297429162, 'd_model': 64, 'n_layers': 4, 'state_dim': 8}
+trial 04 val_mse=1.35941e-04 epochs=80 {'lr': 0.00013088195739364888, 'weight_decay': 1.6741730924106425e-05, 'dropout': 0.23857307476839865, 'd_model': 64, 'n_layers': 3, 'state_dim': 8}
+trial 05 val_mse=7.57793e-04 epochs=80 {'lr': 3.178559754186101e-05, 'weight_decay': 0.0008338710630072001, 'dropout': 0.21116215459437604, 'd_model': 32, 'n_layers': 4, 'state_dim': 32}
+trial 06 val_mse=1.86061e-04 epochs=80 {'lr': 0.00010121890854226912, 'weight_decay': 0.00012243773812751254, 'dropout': 0.3388416083961772, 'd_model': 32, 'n_layers': 3, 'state_dim': 16}
+trial 07 val_mse=1.53441e-04 epochs=80 {'lr': 0.00017641118077529555, 'weight_decay': 0.00895548511102815, 'dropout': 0.11740625307903185, 'd_model': 128, 'n_layers': 1, 'state_dim': 16}
+trial 08 val_mse=1.32529e-04 epochs=80 {'lr': 0.00017297600877242062, 'weight_decay': 0.0002089975605794252, 'dropout': 0.31500832424006925, 'd_model': 64, 'n_layers': 1, 'state_dim': 16}
+trial 09 val_mse=8.47070e-05 epochs=80 {'lr': 0.00011793704579248811, 'weight_decay': 0.001622252701859287, 'dropout': 0.33245954269568334, 'd_model': 128, 'n_layers': 4, 'state_dim': 16}
+best trial 9: val_mse=8.47070e-05  saved to model\best_hparams_vitmamba.json

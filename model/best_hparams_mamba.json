@@ -1,0 +1,23 @@
+{
+  "hp": {
+    "seed": 42,
+    "d_model": 128,
+    "n_layers": 3,
+    "dropout": 0.0024799085364219375,
+    "patch_size": 2,
+    "state_dim": 8,
+    "anchored": false,
+    "lr": 0.0008997733641206789,
+    "weight_decay": 0.022985349686380205,
+    "epochs": 150,
+    "patience": 15,
+    "batch_size": 8,
+    "seq_len": 12
+  },
+  "search_info": {
+    "trial_number": 12,
+    "val_mse": 0.00020540454715956002,
+    "epochs_ran": 50,
+    "n_trials": 15
+  }
+}

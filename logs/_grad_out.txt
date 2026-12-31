@@ -1,0 +1,12 @@
+C:\Users\TKU\Desktop\lab\research\iv_curve\plot_input_gradients.py:198: RuntimeWarning: Mean of empty slice
+  m = np.nanmean(a, 0)
+gradients: (108, 12, 5, 20, 19) (108, 20, 19)
+ViT input gradient share by channel: {'call IV': 0.23399999737739563, 'call mask': 0.1340000033378601, 'put IV': 0.3440000116825104, 'put mask': 0.10499999672174454, 'PALS base': 0.18199999630451202}
+ViT input gradient share by hour: {'t-11': 0.09300000220537186, 't-10': 0.08100000023841858, 't-9': 0.10300000011920929, 't-8': 0.07599999755620956, 't-7': 0.08100000023841858, 't-6': 0.08900000154972076, 't-5': 0.06800000369548798, 't-4': 0.07500000298023224, 't-3': 0.07599999755620956, 't-2': 0.09700000286102295, 't-1': 0.07800000160932541, 't': 0.08399999886751175}
+mean Spearman over samples:
+ vit_vs_abs_pred_change       -0.140
+mamba_vs_abs_pred_change     -0.004
+vit_vs_abs_actual_change      0.050
+mamba_vs_abs_actual_change   -0.332
+rank_ic                       0.233
+saved 108 sample figures + mean figure + npz/csv to result\vit_anchored_fc\gradient

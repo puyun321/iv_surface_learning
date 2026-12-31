@@ -1,0 +1,28 @@
+{
+  "hp": {
+    "seed": 76149,
+    "hidden": 128,
+    "exo_hidden": 8,
+    "n_layers": 2,
+    "dropout": 0.18517743793447444,
+    "knn_k": 4,
+    "sigma": 1.3515651358932042,
+    "lr": 0.00031455904218836956,
+    "weight_decay": 1.296390126576016e-05,
+    "epochs": 150,
+    "patience": 15,
+    "batch_size": 4,
+    "seq_len": 12
+  },
+  "search_info": {
+    "trial_number": 16,
+    "score": 5.02287654671818e-05,
+    "train_r2": 0.9986153841018677,
+    "val_r2": 0.9969888925552368,
+    "gap": 0.0016264915466308594,
+    "val_mse": 3.396385000087321e-05,
+    "test_r2_for_reference_only": 0.9750429391860962,
+    "epochs_ran": 80,
+    "warning": "study.best_trial 是機械式選 score 最小, 沒有排除 train_r2<val_r2 的 gap-exploit 邊界情況 -- 套用這份設定前請對照上面印出的 leaderboard, 確認這個 trial 不是靠早停 (epochs_ran 很小) + gap=0 僥倖贏的。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "hp": {
+    "seed": 42,
+    "d_model": 32,
+    "n_heads": 4,
+    "n_layers": 2,
+    "dropout": 0.3138027428349684,
+    "state_dim": 32,
+    "anchored": false,
+    "code_dim": 8,
+    "ae_hidden": 64,
+    "noise_std": 0.03929631702189511,
+    "drop_prob": 0.10236837255530827,
+    "recon_weight": 0.29439428294209685,
+    "align_weight": 1.1639966737384257e-05,
+    "align_temp": 0.1,
+    "lr": 0.0006647273771796185,
+    "weight_decay": 0.00010135976655540853,
+    "epochs": 150,
+    "patience": 15,
+    "batch_size": 8,
+    "seq_len": 12
+  },
+  "search_info": {
+    "trial_number": 2,
+    "val_mse": 4.022929715574719e-05,
+    "epochs_ran": 80,
+    "n_trials": 10
+  }
+}

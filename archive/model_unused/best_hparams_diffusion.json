@@ -1,0 +1,24 @@
+{
+  "hp": {
+    "seed": 4428,
+    "hidden": 16,
+    "ctx_channels": 16,
+    "exo_hidden": 8,
+    "n_layers": 4,
+    "n_ctx_layers": 2,
+    "n_diffusion_steps": 30,
+    "n_samples": 4,
+    "lr": 0.00036133360202673947,
+    "weight_decay": 0.00036555280028941536,
+    "epochs": 150,
+    "patience": 15,
+    "batch_size": 4,
+    "seq_len": 12
+  },
+  "search_info": {
+    "trial_number": 17,
+    "val_noise_mse": 0.0013905968517065048,
+    "epochs_ran": 80,
+    "note": "score 是 DDPM noise-prediction 的 val loss, 不是 test R2 -- 真正的 test R2 要等 diffusion_model.py 用完整 epochs/patience 重新訓練、跑一次含 reverse sampling 的 evaluate() 才知道。"
+  }
+}

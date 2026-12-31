@@ -1,0 +1,45 @@
+device=cuda
+train_samples=498  val_samples=108  test_samples=108
+n_trials=25  search_epochs<=80  search_patience=10
+
+trial 000  seed= 58802  lr=5.00e-04  wd=4.51e-05  hidden= 32  ctx_channels= 16  n_layers=3  epochs_ran= 26  val_noise_mse=0.00396
+trial 001  seed=  1910  lr=5.66e-04  wd=1.24e-03  hidden= 16  ctx_channels= 64  n_layers=4  epochs_ran= 36  val_noise_mse=0.00768
+trial 002  seed= 25799  lr=1.25e-04  wd=2.19e-02  hidden= 64  ctx_channels= 16  n_layers=3  epochs_ran= 63  val_noise_mse=0.00211
+trial 003  seed= 28583  lr=5.50e-04  wd=6.78e-05  hidden= 32  ctx_channels= 16  n_layers=2  epochs_ran= 49  val_noise_mse=0.00231
+trial 004  seed= 42010  lr=1.16e-04  wd=1.19e-03  hidden= 32  ctx_channels= 32  n_layers=5  epochs_ran= 19  val_noise_mse=0.01028
+trial 005  seed=  1648  lr=3.57e-04  wd=6.85e-04  hidden= 16  ctx_channels= 16  n_layers=5  epochs_ran= 80  val_noise_mse=0.00159
+trial 006  seed= 34680  lr=2.06e-04  wd=8.82e-03  hidden= 16  ctx_channels= 64  n_layers=3  epochs_ran= 34  val_noise_mse=0.00861
+trial 007  seed= 50523  lr=7.06e-04  wd=1.05e-04  hidden= 64  ctx_channels= 64  n_layers=4  epochs_ran= 37  val_noise_mse=0.00422
+trial 008  seed= 49962  lr=2.40e-04  wd=5.47e-03  hidden= 32  ctx_channels= 64  n_layers=3  epochs_ran= 39  val_noise_mse=0.00405
+trial 009  seed= 39040  lr=4.32e-04  wd=7.76e-03  hidden= 64  ctx_channels= 16  n_layers=2  epochs_ran= 14  val_noise_mse=0.00707
+trial 010  seed= 86170  lr=2.86e-04  wd=3.16e-04  hidden= 16  ctx_channels= 32  n_layers=5  epochs_ran= 31  val_noise_mse=0.00788
+trial 011  seed=   414  lr=1.01e-04  wd=2.58e-02  hidden= 64  ctx_channels= 16  n_layers=4  epochs_ran= 28  val_noise_mse=0.00592
+trial 012  seed= 17808  lr=1.47e-04  wd=1.22e-05  hidden= 64  ctx_channels= 16  n_layers=5  epochs_ran= 44  val_noise_mse=0.00259
+trial 013  seed= 16312  lr=3.39e-04  wd=1.38e-03  hidden= 16  ctx_channels= 16  n_layers=4  epochs_ran= 48  val_noise_mse=0.00487
+trial 014  seed= 15658  lr=9.89e-04  wd=2.91e-02  hidden= 64  ctx_channels= 16  n_layers=2  epochs_ran= 60  val_noise_mse=0.00241
+trial 015  seed= 68868  lr=1.78e-04  wd=4.14e-04  hidden= 16  ctx_channels= 16  n_layers=3  epochs_ran= 53  val_noise_mse=0.00585
+trial 016  seed= 23886  lr=1.45e-04  wd=2.45e-03  hidden= 64  ctx_channels= 32  n_layers=5  epochs_ran= 27  val_noise_mse=0.00378
+trial 017  seed=  4428  lr=3.61e-04  wd=3.66e-04  hidden= 16  ctx_channels= 16  n_layers=4  epochs_ran= 80  val_noise_mse=0.00139
+trial 018  seed=  9135  lr=3.76e-04  wd=3.04e-04  hidden= 16  ctx_channels= 16  n_layers=4  epochs_ran= 39  val_noise_mse=0.00596
+trial 019  seed=  9838  lr=2.80e-04  wd=1.50e-04  hidden= 16  ctx_channels= 32  n_layers=5  epochs_ran= 29  val_noise_mse=0.01201
+trial 020  seed=   472  lr=7.36e-04  wd=5.90e-04  hidden= 16  ctx_channels= 16  n_layers=4  epochs_ran= 46  val_noise_mse=0.00493
+trial 021  seed= 26745  lr=3.27e-04  wd=2.60e-05  hidden= 16  ctx_channels= 16  n_layers=3  epochs_ran= 39  val_noise_mse=0.00643
+trial 022  seed= 10001  lr=2.20e-04  wd=3.60e-03  hidden= 16  ctx_channels= 16  n_layers=4  epochs_ran= 46  val_noise_mse=0.00533
+trial 023  seed= 20480  lr=4.10e-04  wd=1.85e-04  hidden= 64  ctx_channels= 16  n_layers=5  epochs_ran= 20  val_noise_mse=0.00649
+trial 024  seed= 31190  lr=1.81e-04  wd=1.56e-02  hidden= 16  ctx_channels= 16  n_layers=3  epochs_ran= 79  val_noise_mse=0.00185
+
+===== leaderboard (前 10 名, 依 val_noise_mse 由小到大) =====
+trial    seed         lr weight_decay hidden ctx_channels n_layers epochs_ran val_noise_mse
+   17    4428   3.61e-04     3.66e-04     16           16        4         80       0.00139
+    5    1648   3.57e-04     6.85e-04     16           16        5         80       0.00159
+   24   31190   1.81e-04     1.56e-02     16           16        3         79       0.00185
+    2   25799   1.25e-04     2.19e-02     64           16        3         63       0.00211
+    3   28583   5.50e-04     6.78e-05     32           16        2         49       0.00231
+   14   15658   9.89e-04     2.91e-02     64           16        2         60       0.00241
+   12   17808   1.47e-04     1.22e-05     64           16        5         44       0.00259
+   16   23886   1.45e-04     2.45e-03     64           32        5         27       0.00378
+    0   58802   5.00e-04     4.51e-05     32           16        3         26       0.00396
+    8   49962   2.40e-04     5.47e-03     32           64        3         39       0.00405
+
+最佳 trial #17: {'seed': 4428, 'hidden': 16, 'ctx_channels': 16, 'exo_hidden': 8, 'n_layers': 4, 'n_ctx_layers': 2, 'n_diffusion_steps': 30, 'n_samples': 4, 'lr': 0.00036133360202673947, 'weight_decay': 0.00036555280028941536, 'epochs': 150, 'patience': 15, 'batch_size': 4, 'seq_len': 12}
+已存到 best_hparams_diffusion.json。執行 diffusion_model.py 會自動讀取這個檔案並用完整 epochs/patience 重新訓練、在 test 集上做最終評估 (含真正的 reverse sampling, 才會得到能跟其他模型比較的 test R2)。

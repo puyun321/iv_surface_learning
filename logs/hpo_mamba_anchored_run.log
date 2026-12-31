@@ -1,0 +1,133 @@
+Traceback (most recent call last):
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table studies already exists
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\TKU\Desktop\lab\research\iv_curve\hpo\hpo_patch.py", line 116, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\TKU\Desktop\lab\research\iv_curve\hpo\hpo_patch.py", line 94, in main
+    study = optuna.create_study(direction="minimize", sampler=sampler, storage=STORAGE,
+                                study_name=name, load_if_exists=True)
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\optuna\_convert_positional_args.py", line 127, in converter_wrapper
+    return func(**kwargs)  # type: ignore[call-arg]
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\optuna\study\study.py", line 1321, in create_study
+    storage = storages.get_storage(storage)
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\optuna\storages\__init__.py", line 51, in get_storage
+    return _CachedStorage(RDBStorage(storage))
+                          ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\optuna\storages\_rdb\storage.py", line 263, in __init__
+    models.BaseModel.metadata.create_all(self.engine)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\schema.py", line 5930, in create_all
+    bind._run_ddl_visitor(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        ddl.SchemaGenerator, self, checkfirst=checkfirst, tables=tables
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 3270, in _run_ddl_visitor
+    conn._run_ddl_visitor(visitorcallable, element, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 2469, in _run_ddl_visitor
+    ).traverse_single(element)
+      ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\visitors.py", line 661, in traverse_single
+    return meth(obj, **kw)
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 985, in visit_metadata
+    self.traverse_single(
+    ~~~~~~~~~~~~~~~~~~~~^
+        table,
+        ^^^^^^
+    ...<2 lines>...
+        _is_metadata_operation=True,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\visitors.py", line 661, in traverse_single
+    return meth(obj, **kw)
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 1023, in visit_table
+    )._invoke_with(self.connection)
+      ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 322, in _invoke_with
+    return bind.execute(self)
+           ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1421, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\ddl.py", line 188, in _execute_on_connection
+    return connection._execute_ddl(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1532, in _execute_ddl
+    ret = self._execute_context(
+        dialect,
+    ...<4 lines>...
+        compiled,
+    )
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\TKU\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) table studies already exists
+[SQL: 
+CREATE TABLE studies (
+	study_id INTEGER NOT NULL, 
+	study_name VARCHAR(512) NOT NULL, 
+	PRIMARY KEY (study_id)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+=== 2026-11-03 20:56:38 start ===
+study mamba_anchored: 0 trials already done, running 10 more
+trial 00 val_mse=1.18535e-04 epochs=29 {'lr': 0.00028614309009256995, 'weight_decay': 0.00269703067464612, 'dropout': 0.0752607840154024, 'd_model': 64, 'n_layers': 3, 'state_dim': 8, 'batch_size': 16}
+trial 01 val_mse=1.18743e-04 epochs=9 {'lr': 0.0003106977304292467, 'weight_decay': 0.0220910953116626, 'dropout': 0.2657474589425903, 'd_model': 32, 'n_layers': 3, 'state_dim': 8, 'batch_size': 8}
+trial 02 val_mse=1.18432e-04 epochs=16 {'lr': 4.999852756207238e-05, 'weight_decay': 0.004691503938364632, 'dropout': 0.3191693588459934, 'd_model': 32, 'n_layers': 1, 'state_dim': 8, 'batch_size': 8}
+trial 03 val_mse=1.18537e-04 epochs=12 {'lr': 0.0008776444487009843, 'weight_decay': 0.004354856926006959, 'dropout': 0.1671141539737734, 'd_model': 64, 'n_layers': 2, 'state_dim': 16, 'batch_size': 16}
+trial 04 val_mse=1.18759e-04 epochs=9 {'lr': 4.304742506151156e-05, 'weight_decay': 0.010362678214700096, 'dropout': 0.006595173926652365, 'd_model': 128, 'n_layers': 1, 'state_dim': 16, 'batch_size': 16}
+trial 05 val_mse=1.18491e-04 epochs=15 {'lr': 7.228954415419162e-05, 'weight_decay': 0.00012243773812751254, 'dropout': 0.3388416083961772, 'd_model': 32, 'n_layers': 2, 'state_dim': 16, 'batch_size': 16}
+trial 06 val_mse=1.18509e-04 epochs=10 {'lr': 5.334255483693034e-05, 'weight_decay': 0.002261657211060174, 'dropout': 0.16836256087888138, 'd_model': 32, 'n_layers': 3, 'state_dim': 8, 'batch_size': 8}
+trial 07 val_mse=1.18507e-04 epochs=41 {'lr': 0.0002834532139338224, 'weight_decay': 0.00031577066986339695, 'dropout': 0.024764074078327793, 'd_model': 64, 'n_layers': 2, 'state_dim': 16, 'batch_size': 16}
+trial 08 val_mse=1.18511e-04 epochs=30 {'lr': 0.0014514601909406373, 'weight_decay': 0.0011547197810125851, 'dropout': 0.27788515155448557, 'd_model': 128, 'n_layers': 3, 'state_dim': 8, 'batch_size': 8}
+trial 09 val_mse=1.18549e-04 epochs=23 {'lr': 0.000336887276895246, 'weight_decay': 3.0659484924813025e-05, 'dropout': 0.16449432648780787, 'd_model': 64, 'n_layers': 3, 'state_dim': 8, 'batch_size': 8}
+best trial 2: val_mse=1.18432e-04  saved to model\best_hparams_mamba_anchored.json

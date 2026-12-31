@@ -1,0 +1,46 @@
+device=cuda
+train_samples=498  val_samples=108  test_samples=108
+n_trials=25  search_epochs<=80  search_patience=10  gap_weight=0.01
+
+trial 000  seed= 58802  lr=5.00e-04  wd=4.51e-05  dropout=0.02  cnn_layers=1  epochs_ran= 24  train_r2=0.9951  val_r2=0.9619  gap=0.0332  val_mse=0.00043  score=0.00076   (test_r2=0.8508, 僅供參考不影響挑選)
+trial 001  seed= 10606  lr=5.34e-04  wd=2.30e-03  dropout=0.19  cnn_layers=2  epochs_ran= 70  train_r2=0.9978  val_r2=0.9770  gap=0.0208  val_mse=0.00026  score=0.00047   (test_r2=0.8937, 僅供參考不影響挑選)
+trial 002  seed=  1910  lr=5.66e-04  wd=1.24e-03  dropout=0.38  cnn_layers=3  epochs_ran= 80  train_r2=0.9988  val_r2=0.9924  gap=0.0064  val_mse=0.00009  score=0.00015   (test_r2=0.9400, 僅供參考不影響挑選)
+trial 003  seed= 60663  lr=2.81e-04  wd=6.08e-05  dropout=0.27  cnn_layers=3  epochs_ran= 80  train_r2=0.9983  val_r2=0.9920  gap=0.0063  val_mse=0.00009  score=0.00015   (test_r2=0.9277, 僅供參考不影響挑選)
+trial 004  seed= 25799  lr=1.25e-04  wd=2.19e-02  dropout=0.10  cnn_layers=2  epochs_ran= 80  train_r2=0.9992  val_r2=0.9632  gap=0.0360  val_mse=0.00042  score=0.00078   (test_r2=0.8789, 僅供參考不影響挑選)
+trial 005  seed= 76826  lr=6.28e-04  wd=7.79e-04  dropout=0.15  cnn_layers=2  epochs_ran= 80  train_r2=0.9947  val_r2=0.9760  gap=0.0187  val_mse=0.00027  score=0.00046   (test_r2=0.8813, 僅供參考不影響挑選)
+trial 006  seed= 28583  lr=5.50e-04  wd=6.78e-05  dropout=0.18  cnn_layers=4  epochs_ran= 80  train_r2=0.9962  val_r2=0.9926  gap=0.0036  val_mse=0.00008  score=0.00012   (test_r2=0.9297, 僅供參考不影響挑選)
+trial 007  seed= 28928  lr=6.09e-04  wd=4.35e-03  dropout=0.17  cnn_layers=1  epochs_ran= 80  train_r2=0.9964  val_r2=0.9637  gap=0.0327  val_mse=0.00041  score=0.00074   (test_r2=0.8289, 僅供參考不影響挑選)
+trial 008  seed= 42010  lr=1.16e-04  wd=1.19e-03  dropout=0.33  cnn_layers=4  epochs_ran= 80  train_r2=0.9972  val_r2=0.9877  gap=0.0095  val_mse=0.00014  score=0.00023   (test_r2=0.8968, 僅供參考不影響挑選)
+trial 009  seed= 20052  lr=3.18e-04  wd=1.30e-02  dropout=0.10  cnn_layers=4  epochs_ran= 80  train_r2=0.9969  val_r2=0.9886  gap=0.0083  val_mse=0.00013  score=0.00021   (test_r2=0.9019, 僅供參考不影響挑選)
+trial 010  seed= 86018  lr=1.98e-04  wd=1.90e-04  dropout=0.26  cnn_layers=3  epochs_ran= 80  train_r2=0.9991  val_r2=0.9880  gap=0.0111  val_mse=0.00014  score=0.00025   (test_r2=0.9019, 僅供參考不影響挑選)
+trial 011  seed=  2284  lr=8.33e-04  wd=1.21e-05  dropout=0.39  cnn_layers=3  epochs_ran= 15  train_r2=0.9341  val_r2=0.9350  gap=0.0000  val_mse=0.00073  score=0.00073   (test_r2=0.7649, 僅供參考不影響挑選)
+trial 012  seed= 40060  lr=9.72e-04  wd=3.30e-04  dropout=0.39  cnn_layers=4  epochs_ran= 61  train_r2=0.9984  val_r2=0.9957  gap=0.0027  val_mse=0.00005  score=0.00008   (test_r2=0.9587, 僅供參考不影響挑選)
+trial 013  seed= 45793  lr=9.28e-04  wd=1.89e-04  dropout=0.27  cnn_layers=4  epochs_ran= 56  train_r2=0.9966  val_r2=0.9923  gap=0.0043  val_mse=0.00009  score=0.00013   (test_r2=0.9264, 僅供參考不影響挑選)
+trial 014  seed= 39848  lr=9.36e-04  wd=2.12e-04  dropout=0.01  cnn_layers=4  epochs_ran= 49  train_r2=0.9994  val_r2=0.9829  gap=0.0165  val_mse=0.00019  score=0.00036   (test_r2=0.9104, 僅供參考不影響挑選)
+trial 015  seed= 55998  lr=4.31e-04  wd=4.31e-05  dropout=0.32  cnn_layers=4  epochs_ran= 80  train_r2=0.9997  val_r2=0.9952  gap=0.0045  val_mse=0.00005  score=0.00010   (test_r2=0.9310, 僅供參考不影響挑選)
+trial 016  seed= 63853  lr=3.91e-04  wd=1.54e-05  dropout=0.33  cnn_layers=4  epochs_ran= 45  train_r2=0.9974  val_r2=0.9915  gap=0.0059  val_mse=0.00010  score=0.00015   (test_r2=0.9035, 僅供參考不影響挑選)
+trial 017  seed= 98052  lr=1.96e-04  wd=4.04e-04  dropout=0.33  cnn_layers=3  epochs_ran= 72  train_r2=0.9990  val_r2=0.9938  gap=0.0052  val_mse=0.00007  score=0.00012   (test_r2=0.9369, 僅供參考不影響挑選)
+trial 018  seed= 50601  lr=3.87e-04  wd=7.47e-05  dropout=0.36  cnn_layers=4  epochs_ran= 67  train_r2=0.9982  val_r2=0.9935  gap=0.0047  val_mse=0.00007  score=0.00012   (test_r2=0.9170, 僅供參考不影響挑選)
+trial 019  seed= 73380  lr=7.41e-04  wd=3.00e-05  dropout=0.23  cnn_layers=3  epochs_ran= 78  train_r2=0.9984  val_r2=0.9881  gap=0.0103  val_mse=0.00013  score=0.00024   (test_r2=0.9167, 僅供參考不影響挑選)
+trial 020  seed= 36623  lr=2.02e-04  wd=4.14e-04  dropout=0.30  cnn_layers=4  epochs_ran= 80  train_r2=0.9992  val_r2=0.9951  gap=0.0042  val_mse=0.00006  score=0.00010   (test_r2=0.9472, 僅供參考不影響挑選)
+trial 021  seed= 38110  lr=2.07e-04  wd=2.85e-04  dropout=0.29  cnn_layers=4  epochs_ran= 65  train_r2=0.9973  val_r2=0.9921  gap=0.0052  val_mse=0.00009  score=0.00014   (test_r2=0.9250, 僅供參考不影響挑選)
+trial 022  seed= 51630  lr=2.70e-04  wd=1.17e-04  dropout=0.30  cnn_layers=4  epochs_ran= 16  train_r2=0.9149  val_r2=0.9246  gap=0.0000  val_mse=0.00085  score=0.00085   (test_r2=0.8046, 僅供參考不影響挑選)
+trial 023  seed= 34300  lr=1.43e-04  wd=5.56e-04  dropout=0.36  cnn_layers=4  epochs_ran= 80  train_r2=0.9971  val_r2=0.9936  gap=0.0035  val_mse=0.00007  score=0.00011   (test_r2=0.9363, 僅供參考不影響挑選)
+trial 024  seed= 18289  lr=4.25e-04  wd=2.56e-05  dropout=0.22  cnn_layers=4  epochs_ran= 80  train_r2=0.9985  val_r2=0.9943  gap=0.0042  val_mse=0.00006  score=0.00011   (test_r2=0.9274, 僅供參考不影響挑選)
+
+===== leaderboard (前 10 名, 依 score 由小到大) =====
+trial    seed         lr weight_decay dropout cnn_layers epochs_ran  train_r2  val_r2     gap   val_mse     score  test_r2
+   12   40060   9.72e-04     3.30e-04    0.39          4         61    0.9984  0.9957  0.0027   0.00005   0.00008   0.9587
+   20   36623   2.02e-04     4.14e-04    0.30          4         80    0.9992  0.9951  0.0042   0.00006   0.00010   0.9472
+   15   55998   4.31e-04     4.31e-05    0.32          4         80    0.9997  0.9952  0.0045   0.00005   0.00010   0.9310
+   23   34300   1.43e-04     5.56e-04    0.36          4         80    0.9971  0.9936  0.0035   0.00007   0.00011   0.9363
+   24   18289   4.25e-04     2.56e-05    0.22          4         80    0.9985  0.9943  0.0042   0.00006   0.00011   0.9274
+    6   28583   5.50e-04     6.78e-05    0.18          4         80    0.9962  0.9926  0.0036   0.00008   0.00012   0.9297
+   18   50601   3.87e-04     7.47e-05    0.36          4         67    0.9982  0.9935  0.0047   0.00007   0.00012   0.9170
+   17   98052   1.96e-04     4.04e-04    0.33          3         72    0.9990  0.9938  0.0052   0.00007   0.00012   0.9369
+   13   45793   9.28e-04     1.89e-04    0.27          4         56    0.9966  0.9923  0.0043   0.00009   0.00013   0.9264
+   21   38110   2.07e-04     2.85e-04    0.29          4         65    0.9973  0.9921  0.0052   0.00009   0.00014   0.9250
+
+最佳 trial #12: {'seed': 40060, 'd_model': 64, 'n_heads': 4, 'n_layers': 3, 'dropout': 0.39248280467021746, 'cnn_embed_layers': 4, 'lr': 0.0009715188061185885, 'weight_decay': 0.0003304157613754959, 'epochs': 150, 'patience': 15, 'batch_size': 4, 'seq_len': 12}
+已存到 best_hparams_cnn_transformer.json -- 套用前請先檢查上面的 leaderboard 有沒有 gap-exploit 的邊界情況。
+執行 cnn_transformer.py 會自動讀取這個檔案並用完整 epochs/patience 重新訓練、在 test 集上做最終評估。

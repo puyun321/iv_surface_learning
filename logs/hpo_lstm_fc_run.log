@@ -1,0 +1,14 @@
+=== 2026-11-04 21:06:41 start ===
+lstm_fc: surface input channels=12
+study lstm_fc: 0 trials already done, running 10 more
+trial 00 val_mse=1.76382e-04 epochs=53 {'lr': 0.0002358283798911618, 'weight_decay': 0.00269703067464612, 'dropout': 0.0752607840154024, 'd_model': 64, 'n_layers': 3, 'patch_size': 1}
+trial 01 val_mse=8.89082e-05 epochs=75 {'lr': 0.00014448455923375835, 'weight_decay': 1.1652984654941351e-05, 'dropout': 0.3010393348834317, 'd_model': 64, 'n_layers': 2, 'patch_size': 1}
+trial 02 val_mse=1.33785e-04 epochs=53 {'lr': 0.00031456865619794677, 'weight_decay': 0.003617009564118348, 'dropout': 0.10319825523127744, 'd_model': 64, 'n_layers': 1, 'patch_size': 2}
+trial 03 val_mse=1.20820e-04 epochs=45 {'lr': 0.000202126818779808, 'weight_decay': 0.00021415136003546457, 'dropout': 0.1526603800807989, 'd_model': 64, 'n_layers': 2, 'patch_size': 1}
+trial 04 val_mse=9.18402e-05 epochs=53 {'lr': 0.0004697102883513882, 'weight_decay': 0.004354856926006959, 'dropout': 0.1671141539737734, 'd_model': 64, 'n_layers': 2, 'patch_size': 2}
+trial 05 val_mse=1.42225e-04 epochs=78 {'lr': 6.0603853104729284e-05, 'weight_decay': 0.0005583276651438419, 'dropout': 0.3581527377845102, 'd_model': 64, 'n_layers': 2, 'patch_size': 2}
+trial 06 val_mse=9.89142e-05 epochs=80 {'lr': 7.106747931999421e-05, 'weight_decay': 1.669550870790211e-05, 'dropout': 0.3608418818344792, 'd_model': 128, 'n_layers': 2, 'patch_size': 2}
+trial 07 val_mse=1.09711e-04 epochs=56 {'lr': 0.000657062212685529, 'weight_decay': 0.002251523412589151, 'dropout': 0.021470061708661482, 'd_model': 128, 'n_layers': 1, 'patch_size': 2}
+trial 08 val_mse=1.85521e-04 epochs=70 {'lr': 8.396725836457693e-05, 'weight_decay': 0.002261657211060174, 'dropout': 0.16836256087888138, 'd_model': 32, 'n_layers': 3, 'patch_size': 1}
+trial 09 val_mse=3.03482e-04 epochs=77 {'lr': 0.0001135808208427628, 'weight_decay': 0.005474007007995987, 'dropout': 0.06754772302599417, 'd_model': 32, 'n_layers': 1, 'patch_size': 1}
+best trial 1: val_mse=8.89082e-05  saved to model\best_hparams_lstm_fc.json

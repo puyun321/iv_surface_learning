@@ -1,0 +1,108 @@
+target=call  models=['PALS', 'Persistence', 'ViT', 'Mamba', 'CNN2D', 'LSTM', 'ViT-Mamba', 'MR-ViT', 'MR-ViT-Mamba', 'MR-Sim', 'MR-Sim (κ, τ)']
+
+=== RMSE ===
+split           train     val    test
+model                                
+PALS          0.00080 0.01089 0.01553
+Persistence   0.01072 0.01411 0.02122
+ViT           0.00085 0.01088 0.01552
+Mamba         0.00088 0.01088 0.01552
+CNN2D         0.00086 0.01088 0.01552
+LSTM          0.00090 0.01088 0.01552
+ViT-Mamba     0.00085 0.01087 0.01552
+MR-ViT        0.00083 0.01088 0.01552
+MR-ViT-Mamba  0.00096 0.01087 0.01551
+MR-Sim        0.00077 0.01089 0.01603
+MR-Sim (κ, τ) 0.00174 0.01104 0.01645
+
+=== MAE ===
+split           train     val    test
+model                                
+PALS          0.00047 0.00111 0.00152
+Persistence   0.00091 0.00133 0.00230
+ViT           0.00055 0.00115 0.00154
+Mamba         0.00058 0.00119 0.00157
+CNN2D         0.00056 0.00116 0.00155
+LSTM          0.00061 0.00121 0.00158
+ViT-Mamba     0.00053 0.00116 0.00156
+MR-ViT        0.00052 0.00114 0.00154
+MR-ViT-Mamba  0.00069 0.00116 0.00164
+MR-Sim        0.00049 0.00111 0.00160
+MR-Sim (κ, τ) 0.00106 0.00176 0.00379
+
+=== MAPE ===
+split          train    val   test
+model                             
+PALS          15.671 15.273 18.019
+Persistence   15.683 15.422 18.299
+ViT           16.857 16.683 18.430
+Mamba         16.874 18.029 20.014
+CNN2D         17.928 17.804 19.823
+LSTM          16.791 18.599 20.020
+ViT-Mamba     17.721 17.367 19.370
+MR-ViT        17.602 17.500 19.669
+MR-ViT-Mamba  13.697 14.367 16.305
+MR-Sim        18.900 20.903 17.914
+MR-Sim (κ, τ) 16.459 17.290 18.161
+
+=== MAPE≥0.05 ===
+split          train   val  test
+model                           
+PALS           0.258 0.552 0.630
+Persistence    0.498 0.629 1.124
+ViT            0.318 0.595 0.664
+Mamba          0.342 0.624 0.692
+CNN2D          0.333 0.606 0.676
+LSTM           0.367 0.640 0.699
+ViT-Mamba      0.311 0.597 0.678
+MR-ViT         0.301 0.584 0.660
+MR-ViT-Mamba   0.445 0.600 0.751
+MR-Sim         0.274 0.570 0.677
+MR-Sim (κ, τ)  0.574 0.882 1.515
+
+=== sMAPE ===
+split          train   val  test
+model                           
+PALS           5.549 8.043 6.463
+Persistence    6.042 8.237 7.449
+ViT            5.441 7.946 6.309
+Mamba          5.524 7.980 6.005
+CNN2D          5.363 7.834 6.090
+LSTM           5.602 8.016 5.896
+ViT-Mamba      5.358 7.899 6.070
+MR-ViT         5.361 7.847 6.074
+MR-ViT-Mamba   7.159 8.841 7.688
+MR-Sim         4.824 6.599 5.295
+MR-Sim (κ, τ)  5.248 7.563 6.288
+
+=== WAPE ===
+split          train   val  test
+model                           
+PALS           0.319 0.676 0.830
+Persistence    0.622 0.810 1.256
+ViT            0.373 0.701 0.844
+Mamba          0.395 0.727 0.860
+CNN2D          0.384 0.708 0.847
+LSTM           0.417 0.738 0.861
+ViT-Mamba      0.363 0.704 0.850
+MR-ViT         0.353 0.692 0.839
+MR-ViT-Mamba   0.469 0.709 0.895
+MR-Sim         0.331 0.677 0.876
+MR-Sim (κ, τ)  0.725 1.070 2.068
+
+=== R2 ===
+split           train     val    test
+model                                
+PALS          0.99992 0.98949 0.98542
+Persistence   0.98590 0.98235 0.97275
+ViT           0.99991 0.98950 0.98543
+Mamba         0.99991 0.98950 0.98543
+CNN2D         0.99991 0.98950 0.98543
+LSTM          0.99990 0.98950 0.98543
+ViT-Mamba     0.99991 0.98952 0.98543
+MR-ViT        0.99992 0.98950 0.98543
+MR-ViT-Mamba  0.99989 0.98953 0.98544
+MR-Sim        0.99993 0.98949 0.98445
+MR-Sim (κ, τ) 0.99963 0.98920 0.98363
+
+saved call_result\model_comparison\split_metrics.png, split_metrics.csv, split_metrics_wide.csv

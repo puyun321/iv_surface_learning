@@ -1,0 +1,16 @@
+trial 00 val_mse=1.185e-04 epochs=25 {'lr': 0.0002358283798911618, 'weight_decay': 0.00269703067464612, 'dropout': 0.0752607840154024, 'd_model': 64, 'n_layers': 3, 'state_dim': 8}
+trial 01 val_mse=1.185e-04 epochs=9 {'lr': 3.20788521217776e-05, 'weight_decay': 0.004138811761482751, 'dropout': 0.24097941560325065, 'd_model': 32, 'n_layers': 2, 'state_dim': 32}
+trial 02 val_mse=1.187e-04 epochs=21 {'lr': 7.4133982012552e-05, 'weight_decay': 2.1488774768625695e-05, 'dropout': 0.3843638968946711, 'd_model': 128, 'n_layers': 3, 'state_dim': 8}
+trial 03 val_mse=1.186e-04 epochs=9 {'lr': 8.173380351412222e-05, 'weight_decay': 0.0037497484085624974, 'dropout': 0.09559473297429162, 'd_model': 64, 'n_layers': 3, 'state_dim': 8}
+trial 04 val_mse=1.187e-04 epochs=10 {'lr': 0.00013088195739364888, 'weight_decay': 1.6741730924106425e-05, 'dropout': 0.23857307476839865, 'd_model': 64, 'n_layers': 2, 'state_dim': 8}
+trial 05 val_mse=1.185e-04 epochs=12 {'lr': 3.178559754186101e-05, 'weight_decay': 0.0008338710630072001, 'dropout': 0.21116215459437604, 'd_model': 32, 'n_layers': 3, 'state_dim': 32}
+trial 06 val_mse=1.186e-04 epochs=13 {'lr': 0.00010121890854226912, 'weight_decay': 0.00012243773812751254, 'dropout': 0.3388416083961772, 'd_model': 32, 'n_layers': 2, 'state_dim': 16}
+trial 07 val_mse=1.186e-04 epochs=23 {'lr': 0.00017641118077529555, 'weight_decay': 0.00895548511102815, 'dropout': 0.11740625307903185, 'd_model': 128, 'n_layers': 1, 'state_dim': 16}
+trial 08 val_mse=1.185e-04 epochs=24 {'lr': 0.00017297600877242062, 'weight_decay': 0.0002089975605794252, 'dropout': 0.31500832424006925, 'd_model': 64, 'n_layers': 1, 'state_dim': 16}
+trial 09 val_mse=1.187e-04 epochs=29 {'lr': 0.00011793704579248811, 'weight_decay': 0.001622252701859287, 'dropout': 0.33245954269568334, 'd_model': 128, 'n_layers': 3, 'state_dim': 16}
+trial 10 val_mse=1.185e-04 epochs=19 {'lr': 0.0006322667765227489, 'weight_decay': 0.00025672553398997563, 'dropout': 0.17466542810913557, 'd_model': 64, 'n_layers': 1, 'state_dim': 16}
+trial 11 val_mse=1.185e-04 epochs=9 {'lr': 3.193932381948242e-05, 'weight_decay': 0.0298037234232626, 'dropout': 0.2710938217647569, 'd_model': 32, 'n_layers': 2, 'state_dim': 32}
+trial 12 val_mse=1.185e-04 epochs=22 {'lr': 0.00044597588741039754, 'weight_decay': 0.00011202555635606606, 'dropout': 0.2907954140521024, 'd_model': 32, 'n_layers': 1, 'state_dim': 32}
+trial 13 val_mse=1.185e-04 epochs=28 {'lr': 0.00034067300188146335, 'weight_decay': 0.0005238663575784166, 'dropout': 0.1774610161759417, 'd_model': 64, 'n_layers': 2, 'state_dim': 32}
+trial 14 val_mse=1.186e-04 epochs=15 {'lr': 0.0009820598527251207, 'weight_decay': 4.8705505948605124e-05, 'dropout': 0.006966380684820861, 'd_model': 32, 'n_layers': 1, 'state_dim': 16}
+best trial 8: val_mse=1.185e-04  saved to model\best_hparams_mamba_anchored.json

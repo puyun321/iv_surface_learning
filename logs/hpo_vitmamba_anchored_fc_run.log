@@ -1,0 +1,14 @@
+=== 2026-11-04 02:00:58 start ===
+vitmamba_anchored_fc: surface input channels=12
+study vitmamba_anchored_fc: 0 trials already done, running 10 more
+trial 00 val_mse=1.18479e-04 epochs=15 {'lr': 0.00028614309009256995, 'weight_decay': 0.00269703067464612, 'dropout': 0.0752607840154024, 'd_model': 64, 'n_layers': 3, 'state_dim': 8, 'batch_size': 8}
+trial 01 val_mse=1.18536e-04 epochs=60 {'lr': 0.002412346421136476, 'weight_decay': 0.0020421627241272305, 'dropout': 0.24265184772747053, 'd_model': 128, 'n_layers': 3, 'state_dim': 32, 'batch_size': 16}
+trial 02 val_mse=1.18462e-04 epochs=11 {'lr': 0.0009474428150032222, 'weight_decay': 0.0007792616539384268, 'dropout': 0.1530830522586568, 'd_model': 128, 'n_layers': 1, 'state_dim': 16, 'batch_size': 4}
+trial 03 val_mse=1.18381e-04 epochs=37 {'lr': 3.624571012553763e-05, 'weight_decay': 0.0002888897732036472, 'dropout': 0.025745476352508546, 'd_model': 128, 'n_layers': 1, 'state_dim': 16, 'batch_size': 4}
+trial 04 val_mse=1.18359e-04 epochs=18 {'lr': 0.00020308865030168038, 'weight_decay': 0.01624056955152596, 'dropout': 0.09837937741048429, 'd_model': 64, 'n_layers': 1, 'state_dim': 8, 'batch_size': 8}
+trial 05 val_mse=1.18570e-04 epochs=19 {'lr': 1.35818792641839e-05, 'weight_decay': 0.0008799421024917411, 'dropout': 0.27780517673110194, 'd_model': 32, 'n_layers': 4, 'state_dim': 16, 'batch_size': 4}
+trial 06 val_mse=1.18419e-04 epochs=21 {'lr': 0.0012667655695291922, 'weight_decay': 0.003640260205274075, 'dropout': 0.1998490345123833, 'd_model': 64, 'n_layers': 3, 'state_dim': 8, 'batch_size': 4}
+trial 07 val_mse=1.18489e-04 epochs=24 {'lr': 0.00037540597657319936, 'weight_decay': 0.007762566891603545, 'dropout': 0.12776840022931343, 'd_model': 128, 'n_layers': 3, 'state_dim': 8, 'batch_size': 16}
+trial 08 val_mse=1.18472e-04 epochs=21 {'lr': 0.0008664548974875709, 'weight_decay': 4.842827072325296e-05, 'dropout': 0.24425042624358007, 'd_model': 64, 'n_layers': 2, 'state_dim': 16, 'batch_size': 4}
+trial 09 val_mse=1.18448e-04 epochs=19 {'lr': 5.9201281735552854e-05, 'weight_decay': 0.00010207044651730779, 'dropout': 0.06955583627857305, 'd_model': 32, 'n_layers': 4, 'state_dim': 8, 'batch_size': 4}
+best trial 4: val_mse=1.18359e-04  saved to model\best_hparams_vitmamba_anchored_fc.json

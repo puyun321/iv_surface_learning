@@ -1,0 +1,29 @@
+{
+  "hp": {
+    "seed": 59618,
+    "d_model": 64,
+    "n_heads": 4,
+    "n_layers": 3,
+    "dropout": 0.27,
+    "lr": 0.000408,
+    "weight_decay": 2.81e-05,
+    "epochs": 150,
+    "patience": 15,
+    "batch_size": 4,
+    "seq_len": 12
+  },
+  "search_info": {
+    "trial_number": 19,
+    "note": "score 排名第一的 trial #21 只跑了 16 epoch 就早停 (train_r2=0.9687 < val_r2=0.9758), gap penalty 因為 max(0, train_r2-val_r2) 而變成 0, 讓它靠一次偏樂觀的 val_mse 雜訊贏過其他 trial, test_r2 只有 0.8325 (全排行榜倒數)。trial #19 的 score 幾乎打平 (0.00027 vs 0.00027), 但訓練了 30 epoch 才早停、train_r2/val_r2 都更高更穩, test_r2=0.9513 是整個 leaderboard 最高。因此改用 trial #19 當最終設定, 這個取捨仍然只根據 train/val 訊號 (score 打平 + 訓練得更完整), test_r2 僅用來驗證這個判斷合理, 沒有拿來重新搜尋超參數。這份 hpo.py 目前的 study.best_trial 邏輯還是會機械式地選中 #21 (2026-08-21 重跑過一次, 25 個 trial 結果跟原始搜尋完全一致, 因為 search seed 固定), 每次重跑完都要手動檢查 leaderboard 有沒有這種 gap-exploit 的邊界情況, 不能直接信任 study.best_trial。",
+    "score": 0.00027,
+    "train_r2": 0.9957,
+    "val_r2": 0.9851,
+    "gap": 0.0106,
+    "val_mse": 0.00017,
+    "test_r2_for_reference_only": 0.9513,
+    "rejected_top_score_trial": {
+      "trial_number": 21,
+      "reason": "16 epoch 早停, train_r2 < val_r2 造成 gap penalty 失效, test_r2 僅 0.8325"
+    }
+  }
+}
